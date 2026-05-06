@@ -1,0 +1,101 @@
+Name,CropType,Hectares,PlantingDate,SeedType,FertilizerUsed,PesticideType,Irrigation,HarvestDate,Yield_sacks,Predicted_Yield_sacks
+Ben Torres,Rice,1.6,26/06/2025,Hybrid,Complete Fertilizer,Herbicide,No,29/09/2025,26.84,27.59
+Anna Flores,Rice,1.58,25/06/2025,Inbred,Organic Compost,Herbicide,Yes,08/10/2025,28.22,28.01
+Ben Torres,Rice,1.34,07/06/2025,Hybrid,Urea,Herbicide,No,15/09/2025,21.32,22.29
+Kyle Herrera,Rice,1.64,17/06/2025,Inbred,Urea,Insecticide,No,26/09/2025,25,27.28
+Paul Garcia,Rice,2.11,12/06/2025,Inbred,Organic Compost,Herbicide,No,21/09/2025,29.4,29.05
+Carlos Gomez,Rice,1.99,01/07/2025,Hybrid,Organic Compost,Fungicide,Yes,08/10/2025,28.38,28.03
+Paul Garcia,Rice,2.16,27/06/2025,Hybrid,Complete Fertilizer,Insecticide,No,15/10/2025,29.5,31.87
+Liza Cruz,Rice,2.36,21/06/2025,Hybrid,Complete Fertilizer,Insecticide,Yes,05/10/2025,31.96,33.11
+Mark Diaz,Rice,1.62,04/06/2025,Hybrid,Organic Compost,Insecticide,Yes,07/09/2025,31.22,30.52
+Kyle Herrera,Rice,2.23,13/06/2025,Hybrid,Organic Compost,Herbicide,No,25/09/2025,30.26,31.07
+Maria Santos,Rice,1.68,29/06/2025,Inbred,Urea,Fungicide,No,16/10/2025,26.74,26.04
+Mark Diaz,Rice,2.09,11/06/2025,Hybrid,Complete Fertilizer,Fungicide,No,24/09/2025,28.4,27.7
+Ben Torres,Rice,1.27,14/06/2025,Hybrid,Complete Fertilizer,Insecticide,Yes,18/09/2025,26.5,26.86
+Mia Torres,Rice,1.31,25/06/2025,Hybrid,Complete Fertilizer,Fungicide,No,04/10/2025,24.28,21.41
+Nina Castro,Rice,1.27,20/06/2025,Hybrid,Complete Fertilizer,Fungicide,No,28/09/2025,23.06,20.47
+Liza Cruz,Rice,1.24,04/06/2025,Hybrid,Complete Fertilizer,Insecticide,Yes,07/09/2025,26.58,25.74
+Leo Ramos,Rice,1.53,14/06/2025,Inbred,Urea,Fungicide,Yes,19/09/2025,29.52,28
+Eric Bautista,Rice,1.68,11/06/2025,Inbred,Organic Compost,Insecticide,No,26/09/2025,23.74,24.21
+Ben Torres,Rice,1.26,20/06/2025,Hybrid,Complete Fertilizer,Fungicide,No,26/09/2025,22.64,21.28
+Leo Ramos,Rice,1.72,18/06/2025,Inbred,Complete Fertilizer,Insecticide,Yes,28/09/2025,28.3,26.18
+Leo Ramos,Rice,1.49,08/06/2025,Inbred,Urea,Insecticide,Yes,26/09/2025,28.66,30.86
+Maria Santos,Rice,2.45,01/06/2025,Inbred,Organic Compost,Insecticide,No,17/09/2025,29.84,29.5
+Olga Reyes,Rice,2.41,11/06/2025,Hybrid,Complete Fertilizer,Insecticide,No,27/09/2025,29.44,29.54
+Mark Diaz,Rice,1.05,19/06/2025,Inbred,Organic Compost,Herbicede,Yes,29/09/2025,24.16,22.02
+Anna Flores,Rice,1.95,06/06/2025,Inbred,Complete Fertilizer,Herbicide,Yes,13/09/2025,29.78,28.96
+Noel Cruz,Rice,1.79,08/06/2025,Inbred,Organic Compost,Fungicide,Yes,15/09/2025,31.86,32.03
+Ana Lopez,Rice,1.57,29/06/2025,Inbred,Complete Fertilizer,Herbicide,Yes,15/10/2025,30.88,29.15
+Mark Diaz,Rice,1.59,20/06/2025,Inbred,Urea,Fungicide,Yes,24/09/2025,27.76,28.32
+Noel Cruz,Rice,1.36,16/06/2025,Inbred,Complete Fertilizer,Herbicide,No,03/10/2025,25.74,24.84
+Ben Torres,Rice,1.57,07/06/2025,Inbred,Organic Compost,Insecticide,Yes,22/09/2025,26.5,26.06
+Kyle Herrera,Rice,2.39,05/06/2025,Inbred,Complete Fertilizer,Insecticide,Yes,21/09/2025,31.6,30.7
+Paul Garcia,Rice,1.67,09/06/2025,Inbred,Organic Compost,Insecticide,Yes,25/09/2025,30.68,33.46
+Anna Flores,Rice,1.28,05/06/2025,Hybrid,Urea,Insecticide,Yes,17/09/2025,24.82,24.8
+Nina Castro,Rice,2.41,09/06/2025,Inbred,Complete Fertilizer,Insecticide,No,19/09/2025,27.72,26.13
+Ben Torres,Rice,1.05,15/06/2025,Hybrid,Complete Fertilizer,Insecticide,Yes,25/09/2025,24.78,26.01
+Anna Flores,Rice,1.32,03/06/2025,Inbred,Urea,Fungicide,Yes,19/09/2025,28.02,26.19
+Grace Mendoza,Rice,1.53,13/06/2025,Hybrid,Urea,Fungicide,No,27/09/2025,25.6,25.91
+Nina Castro,Rice,2.12,01/07/2025,Inbred,Complete Fertilizer,Herbicide,No,11/10/2025,30.02,27.08
+Ana Lopez,Rice,1.52,14/06/2025,Hybrid,Urea,Herbicide,No,26/09/2025,23.14,21.15
+Maria Santos,Rice,1.4,23/06/2025,Hybrid,Organic Compost,Fungicide,Yes,01/10/2025,30.16,30.46
+Rosa Villanueva,Rice,1.57,29/06/2025,Hybrid,Complete Fertilizer,Herbicide,No,06/10/2025,25.44,26.55
+Rosa Villanueva,Rice,1.61,29/06/2025,Inbred,Urea,Fungicide,Yes,02/10/2025,29.4,29.66
+Maria Santos,Rice,1.52,09/06/2025,Inbred,Organic Compost,Fungicide,Yes,27/09/2025,30.4,30.23
+Anna Flores,Rice,1.88,03/06/2025,Inbred,Complete Fertilizer,Fungicide,Yes,10/09/2025,32.34,31.89
+Nina Castro,Rice,1.76,17/06/2025,Hybrid,Organic Compost,Herbicide,Yes,27/09/2025,29.64,27.42
+Mia Torres,Rice,1.52,02/06/2025,Hybrid,Urea,Herbicide,Yes,08/09/2025,27.66,26.58
+Olga Reyes,Rice,2.44,16/06/2025,Hybrid,Complete Fertilizer,Herbicide,Yes,04/10/2025,30.9,30.21
+Carlos Gomez,Rice,1.27,02/06/2025,Hybrid,Organic Compost,Herbicide,Yes,18/09/2025,25.44,27.03
+Ben Torres,Rice,1.98,11/06/2025,Hybrid,Urea,Fungicide,No,23/09/2025,27.06,27.58
+Mia Torres,Rice,1.93,12/06/2025,Hybrid,Urea,Insecticide,Yes,20/09/2025,32.1,29.46
+Rosa Villanueva,Rice,2.38,23/06/2025,Hybrid,Urea,Herbicide,Yes,08/10/2025,30.88,31.37
+Carlos Gomez,Rice,1.9,22/06/2025,Inbred,Urea,Fungicide,No,30/09/2025,27.12,26.54
+Kyle Herrera,Rice,1.77,11/06/2025,Inbred,Organic Compost,Fungicide,Yes,21/09/2025,32.4,31.38
+Nina Castro,Rice,1.73,09/06/2025,Inbred,Complete Fertilizer,Fungicide,Yes,13/09/2025,29.52,30.44
+Kyle Herrera,Rice,1.56,04/06/2025,Hybrid,Organic Compost,Fungicide,Yes,13/09/2025,26.34,27.89
+Mia Torres,Rice,1.13,29/06/2025,Hybrid,Organic Compost,Insecticide,Yes,06/10/2025,26.46,27.86
+Ana Lopez,Rice,1.55,10/06/2025,Inbred,Organic Compost,Herbicide,No,19/09/2025,25.68,24.42
+Joy Navarro,Rice,2.14,02/06/2025,Inbred,Complete Fertilizer,Herbicide,Yes,06/09/2025,31.38,30.92
+Leo Ramos,Rice,1.71,04/06/2025,Hybrid,Complete Fertilizer,Herbicide,No,19/09/2025,25.68,26.18
+Ana Lopez,Rice,1.9,03/06/2025,Hybrid,Urea,Fungicide,Yes,11/09/2025,32.14,33.6
+Grace Mendoza,Rice,1.37,20/06/2025,Inbred,Organic Compost,Insecticide,No,05/10/2025,25.56,24.84
+Mark Diaz,Rice,1.81,02/06/2025,Inbred,Organic Compost,Insecticide,No,11/09/2025,26.04,25.76
+Noel Cruz,Rice,1.01,09/06/2025,Inbred,Urea,Insecticide,Yes,15/09/2025,24.46,22.8
+Leo Ramos,Rice,1.19,08/06/2025,Hybrid,Complete Fertilizer,Insecticide,Yes,15/09/2025,26.86,25.07
+Grace Mendoza,Rice,1.07,18/06/2025,Hybrid,Organic Compost,Insecticide,Yes,05/10/2025,25.76,26.98
+Joy Navarro,Rice,1.71,01/06/2025,Hybrid,Organic Compost,Insecticide,No,17/09/2025,25.06,27.09
+Kyle Herrera,Rice,1.49,21/06/2025,Hybrid,Organic Compost,Fungicide,Yes,25/09/2025,30.96,30.85
+Noel Cruz,Rice,1.92,16/06/2025,Inbred,Urea,Fungicide,Yes,04/10/2025,31.84,33.35
+Carlos Gomez,Rice,1.48,26/06/2025,Hybrid,Complete Fertilizer,Fungicide,Yes,03/10/2025,28.62,29.16
+Leo Ramos,Rice,2.12,11/06/2025,Inbred,Complete Fertilizer,Insecticide,Yes,22/09/2025,33.84,32.87
+Mia Torres,Rice,2.31,15/06/2025,Inbred,Complete Fertilizer,Insecticide,No,25/09/2025,29.06,29.6
+Mark Diaz,Rice,1.59,12/06/2025,Inbred,Urea,Insecticide,Yes,25/09/2025,30.34,32.65
+Anna Flores,Rice,1.27,05/06/2025,Hybrid,Complete Fertilizer,Insecticide,Yes,14/09/2025,28.24,28.19
+Ana Lopez,Rice,1.42,01/06/2025,Inbred,Organic Compost,Herbicide,Yes,11/09/2025,29.54,31.89
+Grace Mendoza,Rice,2.3,01/07/2025,Hybrid,Urea,Insecticide,No,16/10/2025,26.72,22.79
+Paul Garcia,Rice,1.57,20/06/2025,Hybrid,Urea,Herbicide,No,24/09/2025,24.36,25.59
+Nina Castro,Rice,2.43,17/06/2025,Hybrid,Complete Fertilizer,Insecticide,No,22/09/2025,29.12,29.25
+Joy Navarro,Rice,2.33,22/06/2025,Inbred,Organic Compost,Fungicide,No,03/10/2025,30.54,30.09
+Eric Bautista,Rice,2.33,09/06/2025,Hybrid,Organic Compost,Insecticide,No,18/09/2025,26.2,26.34
+Ana Lopez,Rice,2.36,12/06/2025,Inbred,Complete Fertilizer,Insecticide,No,20/09/2025,28.66,25.68
+Ana Lopez,Rice,1.48,20/06/2025,Hybrid,Urea,Herbicide,No,25/09/2025,23.52,23.19
+Olga Reyes,Rice,1.9,03/06/2025,Inbred,Complete Fertilizer,Insecticide,Yes,21/09/2025,31.28,31.82
+Nina Castro,Rice,2.24,20/06/2025,Hybrid,Complete Fertilizer,Herbicide,Yes,30/09/2025,30.26,32.48
+Grace Mendoza,Rice,1.86,02/06/2025,Inbred,Organic Compost,Insecticide,Yes,08/09/2025,30.32,29.54
+Joy Navarro,Rice,1.63,01/06/2025,Hybrid,Urea,Herbicide,Yes,18/09/2025,29.14,27.93
+Olga Reyes,Rice,1.97,30/06/2025,Hybrid,Complete Fertilizer,Fungicide,Yes,08/10/2025,31.84,31.09
+Paul Garcia,Rice,2.15,30/06/2025,Hybrid,Complete Fertilizer,Insecticide,Yes,07/10/2025,32.38,33.75
+Paul Garcia,Rice,2.09,25/06/2025,Hybrid,Organic Compost,Fungicide,No,30/09/2025,28.32,28.81
+Leo Ramos,Rice,2.15,04/06/2025,Hybrid,Organic Compost,Fungicide,No,11/09/2025,27.74,26.95
+Olga Reyes,Rice,2.04,24/06/2025,Inbred,Organic Compost,Fungicide,No,03/10/2025,26.08,26.85
+Eric Bautista,Rice,1.31,29/06/2025,Inbred,Complete Fertilizer,Insecticide,Yes,07/10/2025,27.14,27.29
+Noel Cruz,Rice,2.09,16/06/2025,Hybrid,Complete Fertilizer,Insecticide,Yes,28/09/2025,31.78,33.23
+Mia Torres,Rice,1.7,06/06/2025,Inbred,Organic Compost,Herbicide,No,12/09/2025,27.3,26.25
+Nina Castro,Rice,2.3,26/06/2025,Inbred,Complete Fertilizer,Insecticide,Yes,05/10/2025,32.36,31.87
+Grace Mendoza,Rice,1.57,02/06/2025,Inbred,Urea,Insecticide,No,20/09/2025,25.14,24.55
+Nina Castro,Rice,1.11,02/06/2025,Hybrid,Complete Fertilizer,Herbicide,Yes,14/09/2025,24.46,22.26
+Rosa Villanueva,Rice,2.17,14/06/2025,Inbred,Complete Fertilizer,Insecticide,No,19/09/2025,29.18,29.62
+Mia Torres,Rice,1.07,25/06/2025,Hybrid,Urea,Fungicide,No,04/10/2025,21.84,22.23
+Pedro Reyes,Rice,1.88,28/06/2025,Hybrid,Urea,Fungicide,Yes,11/10/2025,28.96,28.97
+Liza Cruz,Rice,1.56,14/06/2025,Inbred,Urea,Insecticide,Yes,17/09/2025,26.36,26.01
